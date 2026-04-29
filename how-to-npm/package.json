@@ -1,0 +1,16 @@
+{
+  "name": "@zopqi/how-to-npm",
+  "version": "1.0.1",
+  "description": "My first npm project for the workshop",
+  "license": "ISC",
+  "author": "Taras Starodubets",
+  "type": "commonjs",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zopqi/how-to-npm.git"
+  },
+  "scripts": {
+    "test": "node test.js"
+  }
+}
